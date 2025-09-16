@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FInd Length Of last Word", "FInd Length Of last Word\FInd Length Of last Word.csproj", "{41E0BE45-0A7D-4737-894A-253689B4197E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{41E0BE45-0A7D-4737-894A-253689B4197E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{41E0BE45-0A7D-4737-894A-253689B4197E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{41E0BE45-0A7D-4737-894A-253689B4197E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{41E0BE45-0A7D-4737-894A-253689B4197E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {55E94A56-7F58-4B98-ACAA-701452A302A9}
+	EndGlobalSection
+EndGlobal
